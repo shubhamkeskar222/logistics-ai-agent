@@ -1,0 +1,7 @@
+CREATE DATABASE IF NOT EXISTS cold_chain_db;
+
+USE cold_chain_db;
+
+SELECT DATABASE();
+
+SHOW TABLES;

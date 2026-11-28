@@ -1,0 +1,38 @@
+-- ==========================================
+-- COLD CHAIN LOGISTICS
+-- LEGACY FLEET TELEMETRY TABLE
+-- ==========================================
+
+USE cold_chain_db;
+
+CREATE TABLE IF NOT EXISTS TBL_SC_FLEET_HIST_RAW (
+
+    RECORD_ID BIGINT AUTO_INCREMENT PRIMARY KEY,
+
+    TS_UTC DATETIME,
+
+    V_LAT DECIMAL(10, 7),
+
+    V_LON DECIMAL(10, 7),
+
+    IOT_TEMP_VAL_C DECIMAL(6, 2),
+
+    CGO_COND_CD VARCHAR(100),
+
+    RISK_CLS_TXT VARCHAR(100),
+
+    DELAY_PROB_DEC DECIMAL(8, 5),
+
+    PRT_CNG_LVL VARCHAR(100),
+
+    RT_RSK_IDX VARCHAR(100),
+
+    SYS_INGEST_FLAG CHAR(1) DEFAULT 'Y'
+
+);
+
+-- Verify table creation
+SHOW TABLES;
+
+-- Inspect table structure
+DESCRIBE TBL_SC_FLEET_HIST_RAW;
